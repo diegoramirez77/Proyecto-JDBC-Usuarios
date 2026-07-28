@@ -1,0 +1,16 @@
+# Carpetas generadas por NetBeans
+build/
+dist/
+
+# Archivos compilados de Java
+*.class
+
+# Archivos JAR
+*.jar
+
+# Archivos privados de NetBeans
+nbproject/private/
+
+# Archivos temporales
+Thumbs.db
+.DS_Store
